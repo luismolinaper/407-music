@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>407 MUSIC | Live Band & Experiencia Musical</title>
+    <meta name="description" content="407 MUSIC (@407musica) - La mejor banda en vivo para bodas, eventos corporativos y celebraciones exclusivas. Reserva tu fecha y cotiza con nosotros.">
+    <meta name="keywords" content="407 MUSIC, 407musica, banda en vivo, musica para eventos, bodas, corporativos, live band">
+    
+    <!-- Open Graph / Redes Sociales / WhatsApp preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="407 MUSIC | Live Band & Experiencia Musical">
+    <meta property="og:description" content="Música en vivo de alto impacto para tus eventos. Conoce a los integrantes, escucha demos, cotiza tu fecha y accede a pagos directos en QuickBooks.">
+    <meta property="og:image" content="assets/hero-banner.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Animated Lights -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <div class="app-container">
+        <!-- Floating Navigation / Quick Bar -->
+        <header class="top-nav">
+            <div class="nav-brand">
+                <span class="brand-num">407</span>
+                <span class="brand-text">MUSIC</span>
+            </div>
+            <div class="nav-actions">
+                <button class="icon-btn" id="shareBtn" title="Compartir este link" aria-label="Compartir">
+                    <i class="fa-solid fa-share-nodes"></i>
+                </button>
+                <button class="icon-btn" id="qrBtn" title="Ver Código QR" aria-label="Código QR">
+                    <i class="fa-solid fa-qrcode"></i>
+                </button>
+                <a href="#booking" class="nav-cta-btn">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Reservar</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- Hero Section: VIP Concert Ticket / All-Access Pass -->
+        <section class="hero-section">
+            <div class="concert-ticket-wrapper">
+                <div class="ticket-foil-glow"></div>
+                <div class="concert-ticket glass-panel">
+                    <!-- Ticket Header / VIP Badge -->
+                    <div class="ticket-header">
+                        <div class="ticket-brand">
+                            <span class="brand-num">407</span>
+                            <span class="brand-text">MUSIC</span>
+                            <span class="ticket-type-pill"><i class="fa-solid fa-star"></i> VIP ALL-ACCESS PASS</span>
+                        </div>
+                        <div class="ticket-serial">
+                            <span>NO. 407-LIVE-2026</span>
+                        </div>
+                    </div>
+
+                    <!-- Main Ticket Body -->
+                    <div class="ticket-main-grid">
+                        <div class="ticket-media-col">
+                            <div class="ticket-banner-wrap">
+                                <img src="assets/hero-banner.jpg" alt="407 MUSIC en vivo" class="ticket-banner-img">
+                                <div class="ticket-banner-overlay"></div>
+                                <div class="live-tag">
+                                    <span class="live-dot"></span> LIVE CONCERT EXPERIENCE
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="ticket-info-col">
+                            <div class="band-title-wrap">
+                                <h1 class="band-title">407 MUSIC</h1>
+                                <span class="verified-badge" title="Banda Oficial"><i class="fa-solid fa-circle-check"></i></span>
+                            </div>
+                            <a href="https://instagram.com/407musica" target="_blank" rel="noopener" class="ig-handle-pill">
+                                <i class="fa-brands fa-instagram"></i> @407musica
+                            </a>
+                            <p class="hero-tagline">
+                                Tu entrada a la mejor música en vivo. Bodas, eventos corporativos y celebraciones con energía y elegancia de concierto.
+                            </p>
+
+                            <!-- Ticket Specs Row -->
+                            <div class="ticket-meta-row">
+                                <div class="ticket-meta-item">
+                                    <span class="meta-label">TOUR</span>
+                                    <span class="meta-val">EVENTOS 2026</span>
+                                </div>
+                                <div class="ticket-meta-item">
+                                    <span class="meta-label">STAGE</span>
+                                    <span class="meta-val">MAIN & LOUNGE</span>
+                                </div>
+                                <div class="ticket-meta-item">
+                                    <span class="meta-label">GENRES</span>
+                                    <span class="meta-val">POP • ROCK • LATIN</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ticket Perforated Divider (Tear-off line) -->
+                    <div class="ticket-perforated-divider">
+                        <div class="notch notch-left"></div>
+                        <div class="dash-line"></div>
+                        <div class="notch notch-right"></div>
+                    </div>
+
+                    <!-- Ticket Footer & Action Stub -->
+                    <div class="ticket-stub-section">
+                        <!-- Quick Direct Action Buttons -->
+                        <div class="quick-actions-grid">
+                            <a href="#booking" class="action-btn btn-primary ticket-cta">
+                                <i class="fa-solid fa-ticket"></i>
+                                <div class="btn-text-group">
+                                    <span class="btn-title">Reservar / Cotizar Fecha</span>
+                                    <span class="btn-subtitle">Valida tu entrada al show</span>
+                                </div>
+                            </a>
+
+                            <a href="#quickbooks" class="action-btn btn-quickbooks">
+                                <i class="fa-solid fa-receipt"></i>
+                                <div class="btn-text-group">
+                                    <span class="btn-title">Portal QuickBooks</span>
+                                    <span class="btn-subtitle">Facturas y Pagos Seguros</span>
+                                </div>
+                            </a>
+
+                            <a href="https://wa.me/?text=Hola%20407%20MUSIC,%20tengo%20un%20pase%20VIP%20y%20quiero%20cotizar%20un%20evento." target="_blank" rel="noopener" class="action-btn btn-whatsapp" id="heroWhatsAppBtn">
+                                <i class="fa-brands fa-whatsapp"></i>
+                                <div class="btn-text-group">
+                                    <span class="btn-title">WhatsApp Directo</span>
+                                    <span class="btn-subtitle">Atención Inmediata</span>
+                                </div>
+                            </a>
+
+                            <button class="action-btn btn-vcard" id="saveContactBtn">
+                                <i class="fa-solid fa-address-card"></i>
+                                <div class="btn-text-group">
+                                    <span class="btn-title">Guardar Contacto</span>
+                                    <span class="btn-subtitle">Ficha Digital (.vcf)</span>
+                                </div>
+                            </button>
+                        </div>
+
+                        <!-- Barcode Simulation for Concert Ticket -->
+                        <div class="ticket-barcode-wrap">
+                            <div class="barcode-lines">
+                                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                            </div>
+                            <span class="barcode-number">★ 407-MUSIC-ALL-ACCESS-PASS-VIP ★</span>
+                        </div>
+
+                        <!-- Interactive Live Audio Player Simulation -->
+                        <div class="music-player-card">
+                            <div class="player-left">
+                                <button class="play-toggle-btn" id="playAudioBtn" aria-label="Reproducir demo">
+                                    <i class="fa-solid fa-play" id="playIcon"></i>
+                                </button>
+                                <div class="track-info">
+                                    <span class="track-title">407 MUSIC Live Medley Demo</span>
+                                    <span class="track-artist">Pop • Funk • Rock • Latin Hits</span>
+                                </div>
+                            </div>
+                            <div class="player-right">
+                                <div class="sound-wave" id="soundWave">
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                    <span class="bar"></span>
+                                </div>
+                                <span class="track-time" id="trackTime">0:00 / 1:30</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reseña / About Us Section -->
+        <section class="section-container" id="about">
+            <div class="section-header">
+                <span class="section-kicker">PROPUESTA MUSICAL</span>
+                <h2 class="section-heading">Reseña de la Banda</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="glass-panel about-card">
+                <div class="about-quote">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p class="about-text">
+                        <strong>407 MUSIC</strong> es un proyecto musical de alto rendimiento conformado por 4 músicos profesionales apasionados por transformar cada evento en una experiencia vibrante y memorable. Fusionamos los mayores éxitos del pop en inglés y español, rock clásico, disco, funk y ritmos latinos con arreglos frescos y un sonido potente.
+                    </p>
+                </div>
+
+                <div class="feature-badges-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-music"></i></div>
+                        <div class="feature-content">
+                            <h4>Repertorio Multigénero</h4>
+                            <p>Pop, Rock, Funk, Disco, 80s/90s/2000s y Éxitos Actuales adaptables a tu tipo de evento.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
+                        <div class="feature-content">
+                            <h4>Sonido Profesional</h4>
+                            <p>Equipamiento de audio e iluminación de alta fidelidad, microfonía y puesta en escena impecable.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+                        <div class="feature-content">
+                            <h4>Experiencia para Eventos</h4>
+                            <p>Especialistas en Bodas, Eventos Corporativos, Galas, Aniversarios y Fiestas Privadas VIP.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                        <div class="feature-content">
+                            <h4>Formato 4 Piezas</h4>
+                            <p>Un cuarteto compacto, dinámico y versátil con la fuerza de una banda completa.</p>
+                        </div>
+                    </div>
+                </div>
+
+        <!-- Formatos de Show Profesionales (Full Band vs Dúo Vocal) -->
+        <section class="section-container" id="formats">
+            <div class="section-header">
+                <span class="section-kicker">FORMATOS DISPONIBLES</span>
+                <h2 class="section-heading">Nuestras Opciones de Show</h2>
+                <div class="heading-line"></div>
+                <p class="section-subtext">Elige el formato perfecto según la magnitud y el estilo de tu evento</p>
+            </div>
+
+            <!-- Format Selector Tabs -->
+            <div class="format-switcher-tabs">
+                <button class="format-tab-btn active" id="tabFullBand" onclick="switchFormat('fullband')">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <span>407 FULL BAND (Show Completo)</span>
+                </button>
+                <button class="format-tab-btn" id="tabDuo" onclick="switchFormat('duo')">
+                    <i class="fa-solid fa-microphone-lines"></i>
+                    <span>407 DÚO VOCAL (Formato Íntimo)</span>
+                </button>
+            </div>
+
+            <!-- Card Formato 1: FULL BAND -->
+            <div class="format-card glass-panel active" id="formatFullBandCard">
+                <div class="format-header-badge full">
+                    <span class="badge-icon"><i class="fa-solid fa-fire"></i></span>
+                    <span class="badge-text">EXPERIENCIA ESTELAR & FIESTA</span>
+                </div>
+                <div class="format-card-body">
+                    <div class="format-main-info">
+                        <h3 class="format-title">407 Full Band Experience</h3>
+                        <p class="format-tagline">Jay, Rica, Cova y Luismo en vivo para encender la pista de baile con energía total.</p>
+                        <p class="format-desc">
+                            Diseñado para ser el show principal de tu evento. La banda completa en vivo con <strong>Jay</strong> y <strong>Rica</strong> al frente en las voces principales, <strong>Cova</strong> en los solos y guitarras eléctricas, y <strong>Luismo</strong> en la percusión, congas y coros. Perfecto para bodas (hora loca y recepción bailable), fiestas corporativas, galas y aniversarios.
+                        </p>
+                    </div>
+
+                    <div class="format-specs-grid">
+                        <div class="spec-item">
+                            <i class="fa-solid fa-users"></i>
+                            <div>
+                                <strong>Alineación</strong>
+                                <span>Jay, Rica, Cova y Luismo (4 Músicos)</span>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fa-solid fa-music"></i>
+                            <div>
+                                <strong>Ambiente</strong>
+                                <span>100% Bailable, Alta Energía & Show</span>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fa-solid fa-champagne-glasses"></i>
+                            <div>
+                                <strong>Ideal Para</strong>
+                                <span>Fiestas de Bodas, Galas & Eventos Grandes</span>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fa-solid fa-volume-high"></i>
+                            <div>
+                                <strong>Sonido</strong>
+                                <span>Full Audio, Luces & Impacto Escénico</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="format-card-cta">
+                        <button class="btn-primary full-width" onclick="selectFormatForBooking('407 Full Band (4 Músicos)')">
+                            <i class="fa-solid fa-calendar-check"></i> Cotizar Formato Full Band
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card Formato 2: DÚO VOCAL -->
+            <div class="format-card glass-panel" id="formatDuoCard" style="display: none;">
+                <div class="format-header-badge duo">
+                    <span class="badge-icon"><i class="fa-solid fa-martini-glass"></i></span>
+                    <span class="badge-text">ELEGANTE, CÓCTEL & ACÚSTICO</span>
+                </div>
+                <div class="format-card-body">
+                    <div class="format-main-info">
+                        <h3 class="format-title">407 Dúo Vocal & Acústico</h3>
+                        <p class="format-tagline">Jay & Rica en vivo: 2 voces principales con sofisticación musical.</p>
+                        <p class="format-desc">
+                            El formato perfecto cuando buscas elegancia, calidez y un volumen controlado sin perder la fuerza y armonías de <strong>Jay & Rica</strong>. Ideal para amenizar cócteles de bienvenida, ceremonias de boda (civil o religiosa), cenas privadas, terrazas, lounges y recepciones corporativas.
+                        </p>
+                    </div>
+
+                    <div class="format-specs-grid">
+                        <div class="spec-item">
+                            <i class="fa-solid fa-user-group"></i>
+                            <div>
+                                <strong>Alineación</strong>
+                                <span>Jay & Rica (2 Voces Principales)</span>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fa-solid fa-guitar"></i>
+                            <div>
+                                <strong>Ambiente</strong>
+                                <span>Cóctel, Acústico, Lounge & Baladas</span>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fa-solid fa-ring"></i>
+                            <div>
+                                <strong>Ideal Para</strong>
+                                <span>Ceremonias, Cócteles, Cenas & Recepciones</span>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fa-solid fa-volume-low"></i>
+                            <div>
+                                <strong>Sonido</strong>
+                                <span>Setup Compacto & Volumen Moderado</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="format-card-cta">
+                        <button class="btn-primary full-width" onclick="selectFormatForBooking('407 Dúo Vocal (Jay & Rica)')">
+                            <i class="fa-solid fa-calendar-check"></i> Cotizar Formato Dúo Vocal
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Integrantes de la Banda (4 Miembros) -->
+        <section class="section-container" id="members">
+            <div class="section-header">
+                <span class="section-kicker">TALENTO & PASIÓN</span>
+                <h2 class="section-heading">Los 4 Integrantes</h2>
+                <div class="heading-line"></div>
+                <p class="section-subtext">Toca cada integrante para conocer su rol y trayectoria en 407 MUSIC</p>
+            </div>
+
+            <div class="members-grid">
+                <!-- Miembro 1: Jay -->
+                <div class="member-card glass-panel" onclick="openMemberModal(0)">
+                    <div class="member-img-wrap">
+                        <img src="assets/member1.jpg" alt="Jay - Voz Principal" class="member-img">
+                        <div class="member-role-badge">
+                            <i class="fa-solid fa-microphone-lines"></i> Voz Principal & Frontman
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Jay</h3>
+                        <p class="member-subtitle">Voz Principal & Líder Escénico</p>
+                        <p class="member-snippet">Frontman de 407 MUSIC. Imponente presencia, rango vocal bilingüe y la energía que lidera cada presentación.</p>
+                        <button class="member-detail-btn">
+                            Ver detalles <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Miembro 2: Rica -->
+                <div class="member-card glass-panel" onclick="openMemberModal(1)">
+                    <div class="member-img-wrap">
+                        <img src="assets/member4.jpg" alt="Rica - Voz Principal" class="member-img">
+                        <div class="member-role-badge">
+                            <i class="fa-solid fa-microphone"></i> Voz Principal & Co-Frontman
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Rica</h3>
+                        <p class="member-subtitle">Voz Principal & Armonías</p>
+                        <p class="member-snippet">Segundo pilar vocal de la banda. Versatilidad, carisma y co-líder vocal tanto en el formato Dúo como en Full Band.</p>
+                        <button class="member-detail-btn">
+                            Ver detalles <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Miembro 3: Cova -->
+                <div class="member-card glass-panel" onclick="openMemberModal(2)">
+                    <div class="member-img-wrap">
+                        <img src="assets/member2.jpg" alt="Cova - Guitarra Eléctrica" class="member-img">
+                        <div class="member-role-badge">
+                            <i class="fa-solid fa-guitar"></i> Guitarra Eléctrica & Solos
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Cova</h3>
+                        <p class="member-subtitle">Guitarra Eléctrica & Show</p>
+                        <p class="member-snippet">Fuerza, riffs electrizantes y solos icónicos en vivo que le dan el sonido moderno y potente a 407 MUSIC.</p>
+                        <button class="member-detail-btn">
+                            Ver detalles <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Miembro 4: Luismo -->
+                <div class="member-card glass-panel" onclick="openMemberModal(3)">
+                    <div class="member-img-wrap">
+                        <img src="assets/member3.jpg" alt="Luismo - Percusión y Cantante" class="member-img">
+                        <div class="member-role-badge">
+                            <i class="fa-solid fa-drum"></i> Percusión (Congas) & Voz
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Luismo</h3>
+                        <p class="member-subtitle">Percusión, Congas & Cantante</p>
+                        <p class="member-snippet">El sabor del ritmo latino en las congas y potencia vocal complementaria para encender el escenario.</p>
+                        <button class="member-detail-btn">
+                            Ver detalles <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Reserva y Cotización Interactiva -->
+        <section class="section-container" id="booking">
+            <div class="section-header">
+                <span class="section-kicker">DISPONIBILIDAD & FECHAS</span>
+                <h2 class="section-heading">Reserva tu Evento</h2>
+                <div class="heading-line"></div>
+                <p class="section-subtext">Completa los datos y te responderemos con una propuesta personalizada de inmediato.</p>
+            </div>
+
+            <div class="glass-panel booking-card">
+                <form id="bookingForm" class="booking-form" onsubmit="handleBookingSubmit(event)">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="clientName"><i class="fa-solid fa-user"></i> Tu Nombre / Empresa</label>
+                            <input type="text" id="clientName" placeholder="Ej. Carlos Mendoza" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="formatChoice"><i class="fa-solid fa-layer-group"></i> Formato de Show Deseado</label>
+                            <select id="formatChoice" required>
+                                <option value="407 Full Band (4 Músicos - Show Completo)" selected>⚡ 407 Full Band (4 Músicos - Show Completo)</option>
+                                <option value="407 Dúo Vocal (2 Cantantes - Formato Íntimo)">🎙️ 407 Dúo Vocal (2 Cantantes - Formato Íntimo)</option>
+                                <option value="Deseo asesoría para elegir el mejor formato">❓ Deseo asesoría para elegir el formato</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="eventType"><i class="fa-solid fa-champagne-glasses"></i> Tipo de Evento</label>
+                            <select id="eventType" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option value="Boda / Matrimonio">Boda / Matrimonio</option>
+                                <option value="Evento Corporativo / Gala">Evento Corporativo / Gala</option>
+                                <option value="Cumpleaños / Fiesta Privada">Cumpleaños / Fiesta Privada</option>
+                                <option value="Festival / Concierto">Festival / Concierto</option>
+                                <option value="Bar / Restaurante / Club">Bar / Restaurante / Club</option>
+                                <option value="Otro tipo de celebración">Otro tipo de celebración</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="eventDate"><i class="fa-solid fa-calendar"></i> Fecha Estimada</label>
+                            <input type="date" id="eventDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="eventLocation"><i class="fa-solid fa-location-dot"></i> Ciudad / Lugar del Evento</label>
+                            <input type="text" id="eventLocation" placeholder="Ej. Orlando, Miami, Tampa..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guestCount"><i class="fa-solid fa-users"></i> Cantidad Estimada de Invitados</label>
+                            <select id="guestCount">
+                                <option value="Menos de 50 invitados">Menos de 50 invitados</option>
+                                <option value="50 a 100 invitados" selected>50 a 100 invitados</option>
+                                <option value="100 a 250 invitados">100 a 250 invitados</option>
+                                <option value="Más de 250 invitados">Más de 250 invitados (Gran evento)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="clientPhone"><i class="fa-solid fa-phone"></i> Teléfono de Contacto</label>
+                            <input type="tel" id="clientPhone" placeholder="+1 (407) 000-0000" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="eventNotes"><i class="fa-solid fa-comment-dots"></i> Detalles Adicionales o Canciones Especiales (Opcional)</label>
+                        <textarea id="eventNotes" rows="3" placeholder="Cuéntanos sobre el horario, estilo de música preferido o detalles del lugar..."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="submit-booking-btn">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>Enviar Solicitud por WhatsApp</span>
+                        </button>
+                        <button type="button" class="copy-quote-btn" onclick="copyBookingDetails()">
+                            <i class="fa-solid fa-copy"></i>
+                            <span>Copiar Datos</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Sección Directa QuickBooks & Facturación -->
+        <section class="section-container" id="quickbooks">
+            <div class="section-header">
+                <span class="section-kicker">PAGOS & FACTURACIÓN OFICIAL</span>
+                <h2 class="section-heading">Portal de Clientes QuickBooks</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="glass-panel qb-card">
+                <div class="qb-badge">
+                    <i class="fa-solid fa-shield-halved"></i> PAGOS SEGUROS & FACTURACIÓN ELECTRÓNICA
+                </div>
+
+                <div class="qb-content-wrapper">
+                    <div class="qb-icon-big">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <div class="qb-text-area">
+                        <h3 class="qb-title">¿Tienes una factura o cotización pendiente?</h3>
+                        <p class="qb-desc">
+                            Para tu total tranquilidad y profesionalismo, procesamos presupuestos, contratos y pagos a través de <strong>QuickBooks Online</strong>. Aceptamos transferencias bancarias ACH, tarjetas de crédito/débito y emitimos facturas oficiales deducibles para empresas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="qb-actions-bar">
+                    <!-- Enlace personalizable a QuickBooks de la banda -->
+                    <a href="https://connect.intuit.com/pay" target="_blank" rel="noopener" class="qb-primary-btn" id="qbDirectLink">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        <span>Ir a Pagar en QuickBooks</span>
+                    </a>
+                    <button class="qb-secondary-btn" onclick="openQbInfoModal()">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span>¿Cómo funciona?</span>
+                    </button>
+                </div>
+
+                <div class="qb-features-pill-row">
+                    <span class="qb-pill"><i class="fa-solid fa-check"></i> Pagos con Tarjeta & ACH</span>
+                    <span class="qb-pill"><i class="fa-solid fa-check"></i> Recibos Inmediatos</span>
+                    <span class="qb-pill"><i class="fa-solid fa-check"></i> Contratos Transparentes</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Redes Sociales & Canales Oficiales -->
+        <section class="section-container" id="socials">
+            <div class="section-header">
+                <span class="section-kicker">SÍGUENOS Y CONECTA</span>
+                <h2 class="section-heading">Redes y Contacto</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="social-links-grid">
+                <!-- Instagram -->
+                <a href="https://instagram.com/407musica" target="_blank" rel="noopener" class="social-card glass-panel ig">
+                    <div class="social-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <div class="social-meta">
+                        <span class="social-platform">Instagram</span>
+                        <span class="social-handle">@407musica</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right social-arrow"></i>
+                </a>
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/?text=Hola%20407%20MUSIC" target="_blank" rel="noopener" class="social-card glass-panel wa" id="socialWhatsAppBtn">
+                    <div class="social-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="social-meta">
+                        <span class="social-platform">WhatsApp</span>
+                        <span class="social-handle">Chat con Booking</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right social-arrow"></i>
+                </a>
+
+                <!-- YouTube -->
+                <a href="https://youtube.com" target="_blank" rel="noopener" class="social-card glass-panel yt">
+                    <div class="social-icon"><i class="fa-brands fa-youtube"></i></div>
+                    <div class="social-meta">
+                        <span class="social-platform">YouTube</span>
+                        <span class="social-handle">Videos en Vivo & Covers</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right social-arrow"></i>
+                </a>
+
+                <!-- Spotify -->
+                <a href="https://spotify.com" target="_blank" rel="noopener" class="social-card glass-panel spot">
+                    <div class="social-icon"><i class="fa-brands fa-spotify"></i></div>
+                    <div class="social-meta">
+                        <span class="social-platform">Spotify</span>
+                        <span class="social-handle">Playlist & Sets Recomendados</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right social-arrow"></i>
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://tiktok.com/@407musica" target="_blank" rel="noopener" class="social-card glass-panel tt">
+                    <div class="social-icon"><i class="fa-brands fa-tiktok"></i></div>
+                    <div class="social-meta">
+                        <span class="social-platform">TikTok</span>
+                        <span class="social-handle">@407musica clips</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right social-arrow"></i>
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:booking@407music.com?subject=Consulta%20Evento%20407%20MUSIC" class="social-card glass-panel email">
+                    <div class="social-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="social-meta">
+                        <span class="social-platform">Correo Electrónico</span>
+                        <span class="social-handle">booking@407music.com</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right social-arrow"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <div class="footer-brand">
+                <span class="brand-num">407</span> MUSIC
+            </div>
+            <p class="footer-copy">
+                © <span id="currentYear">2026</span> <strong>407 MUSIC</strong> (@407musica). Todos los derechos reservados.
+            </p>
+            <p class="footer-sub">Live Band • Weddings • Corporate Events • Private Shows</p>
+            <div class="footer-links-quick">
+                <a href="#about">Reseña</a> • 
+                <a href="#members">Integrantes</a> • 
+                <a href="#booking">Cotización</a> • 
+                <a href="#quickbooks">QuickBooks</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- MODAL: Detalle de Integrante -->
+    <div class="modal-overlay" id="memberModal" onclick="closeModalOnOverlay(event, 'memberModal')">
+        <div class="modal-card glass-panel modal-member">
+            <button class="modal-close-btn" onclick="closeMemberModal()" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-member-header">
+                <img id="modalMemberImg" src="" alt="Integrante" class="modal-member-pic">
+                <div>
+                    <span class="modal-member-badge" id="modalMemberBadge">Rol</span>
+                    <h3 class="modal-member-name" id="modalMemberName">Nombre</h3>
+                    <p class="modal-member-sub" id="modalMemberSub">Especialidad</p>
+                </div>
+            </div>
+            <div class="modal-member-body">
+                <h4>Trayectoria & Estilo</h4>
+                <p id="modalMemberBio">Biografía detallada del músico.</p>
+                
+                <h4>Equipo & Instrumentos</h4>
+                <div class="tags-container" id="modalMemberGear">
+                    <!-- Gear tags dynamically loaded -->
+                </div>
+            </div>
+            <div class="modal-footer-action">
+                <button class="btn-primary full-width" onclick="scrollToBookingFromModal()">
+                    <i class="fa-solid fa-calendar-check"></i> Consultar Fecha con la Banda
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: Código QR para compartir -->
+    <div class="modal-overlay" id="qrModal" onclick="closeModalOnOverlay(event, 'qrModal')">
+        <div class="modal-card glass-panel text-center">
+            <button class="modal-close-btn" onclick="closeQrModal()" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            <div class="qr-header">
+                <div class="brand-badge-small">
+                    <span class="brand-num">407</span> MUSIC
+                </div>
+                <h3>Escanea este Código QR</h3>
+                <p class="text-muted">Abre la cámara de tu celular para guardar o compartir la tarjeta digital de 407 MUSIC</p>
+            </div>
+
+            <div class="qr-code-box" id="qrContainer">
+                <!-- Dynamic SVG QR Code will be rendered here -->
+            </div>
+
+            <div class="qr-actions">
+                <button class="btn-primary" onclick="copyCurrentLink()">
+                    <i class="fa-solid fa-link"></i> <span id="copyLinkBtnText">Copiar Link</span>
+                </button>
+                <button class="btn-secondary" onclick="shareViaNavigator()">
+                    <i class="fa-solid fa-share-nodes"></i> Compartir
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: Información QuickBooks -->
+    <div class="modal-overlay" id="qbModal" onclick="closeModalOnOverlay(event, 'qbModal')">
+        <div class="modal-card glass-panel">
+            <button class="modal-close-btn" onclick="closeQbInfoModal()" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            <div class="qb-modal-header">
+                <div class="qb-modal-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Proceso de Pago Seguro QuickBooks</h3>
+            </div>
+            <div class="qb-modal-steps">
+                <div class="step-item">
+                    <div class="step-num">1</div>
+                    <div class="step-text">
+                        <strong>Recibe tu Cotización / Factura</strong>
+                        <p>Tras acordar los detalles de tu evento, te enviamos el link oficial de tu factura emitida por QuickBooks vía Email o WhatsApp.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">2</div>
+                    <div class="step-text">
+                        <strong>Selecciona tu Método Preferido</strong>
+                        <p>Paga con Tarjeta de Crédito, Débito o Transferencia Bancaria Directa (ACH) sin comisiones ocultas.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">3</div>
+                    <div class="step-text">
+                        <strong>Confirmación y Reserva Garantizada</strong>
+                        <p>Recibes tu comprobante fiscal de inmediato y tu fecha queda 100% apartada en el calendario oficial de 407 MUSIC.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer-action">
+                <a href="https://connect.intuit.com/pay" target="_blank" rel="noopener" class="qb-primary-btn full-width">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Acceder a QuickBooks
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-notification" id="toastMessage">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastText">Enlace copiado al portapapeles</span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
