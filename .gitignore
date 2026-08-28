@@ -1,4 +1,28 @@
+# macOS
 .DS_Store
-.agents/
+.AppleDouble
+._*
+
+# Agent config (contains GitHub token — never commit)
+.agents/mcp_config.json
+
+# Logs
 *.log
+npm-debug.log*
+
+# Node (if ever added)
+node_modules/
+.env
+.env.local
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Build outputs
+dist/
+build/
+
+# Misc
 Thumbs.db
